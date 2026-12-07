@@ -2,8 +2,8 @@
 
 [(News Coverage in Chinese; 新聞報導)][news]
 
-- 2026: Received 2026 A* Awards 金仝獎 (Li-Ni Fu, Chang-Chi Meng, Chien-Hua Chen, Co-advised by Hen-Hsen Huang)
-  - 2026 A* Awards 金仝獎 (傅莉妮、孟昶緻、陳建樺, Co-advisor 黃瀚萱)
+- 2026: Received 2026 A* Awards 金仝獎 (Li-Ni Fu, Chang-Chi Meng, Chien-Hua Chen, Hen-Hsen Huang)
+  - 2026 A* Awards 金仝獎 (傅莉妮、孟昶緻、陳建樺, 黃瀚萱)
 - 2026: Received the Best Paper Runner-Up Award in the IEEE Conference on Games 2026 (CoG 2026), Madrid, Spain, September 2026.
   - Qian-Rong Lee, Hung Guei, Ti-Rong Wu, I-Chen Wu, "MAPLE: Multi-State Aggregated Policy Evaluation for AlphaZero in Imperfect-Information Games,"
   - 榮獲 IEEE CoG 2026 會議之最佳論文亞軍獎 (2/248 = 0.8%)
