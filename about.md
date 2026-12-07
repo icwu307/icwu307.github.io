@@ -25,7 +25,8 @@
 ### Editorship
 
 - 2017 ~ now: **Editor-in-chief of ICGA Journal (SCI).**
-- 2014 ~ now: **Associate Editor in the Editorial Board of IEEE Transactions on Games (SCI).**
+- 2026 ~ now: **Senior Editor in the Editorial Board of IEEE Transactions on Games (SCI).**
+- 2014 ~ 2026: **Associate Editor in the Editorial Board of IEEE Transactions on Games (SCI).**
 - 2014 ~ now: Member of Editorial Board of Journal of Experimental & Theoretical Artificial Intelligence (SCI).
 - 2014 ~ now: Member of Editorial Board of Journal of Game Puzzle Design.
 - 2018: Guest Editor of IEEE Transactions on Games (SCI).
